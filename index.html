@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple To-Do App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Simple To-Do App</h1>
+
+      <form id="todo-form" class="row">
+        <label class="sr-only" for="task-input">Task</label>
+        <input
+          id="task-input"
+          type="text"
+          placeholder="Type a task..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit">Add</button>
+      </form>
+
+      <ul id="task-list" class="list"></ul>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
